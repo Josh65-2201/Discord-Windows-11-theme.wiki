@@ -1,1 +1,1 @@
-Welcome to the Discord-Win11-theme wiki!
+This Wiki will show an overview of changes made that might affect usability.
