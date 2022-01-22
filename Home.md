@@ -1,4 +1,4 @@
-This Wiki will show an overview of changes made that might affect usability.
+This Wiki will show an overview of changes made that will affect usability.
 
 
 ## Control changes
@@ -11,3 +11,10 @@ Some controls have moved to conformt with Windows 11 styles.
 
 ## Disabled elements
 - Notfications/Toasts for Discord and better discord
+- BD minimal mode (Does change anything ive seen)
+- BD public server button
+- Gift button (BD toggle doesnt do anything)
+
+
+## Moved settings
+- Toast/Notifications now have an global toggle in the themes settings
